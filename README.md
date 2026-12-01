@@ -2,7 +2,7 @@
 
 **A Historical and Philosophical Science Fiction Series**
 
-**Author: Gauss-K (高斯)**
+**Author: [Gauss-K (高斯)](https://www.alphaxiv.org/@gauss-k)**
 
 *Available in English and Chinese | 提供英文版与中文版*
 
